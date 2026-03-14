@@ -1,0 +1,91 @@
+baseURL = "https://maorsabag.github.io/"
+defaultContentLanguage = "en"
+languageCode = "en"
+title = "MaorSabag's Blog"
+theme = "LoveIt"
+
+[params]
+  version = "0.1.0"
+  description = "Offensive Security Research"
+  keywords = ["red team", "malware dev", "pentesting"]
+  defaultTheme = "dark"          # always start in dark mode
+  gitRepo = ""
+  fingerprint = ""
+  dateFormat = "2006-01-02"  
+
+  [params.header]
+    desktopMode = "fixed"
+    mobileMode = "auto"
+    [params.header.title]
+      name = "MaorSabag"
+      typeit = false
+
+  [params.footer]
+    enable = true
+    hugo = false
+    copyright = true
+    author = false
+    since = 2025
+
+  [params.home]
+    rss = 10
+    [params.home.profile]
+      enable = true
+      avatarURL = "/images/KRAK3N.png"   # optional
+      title = "KRAK3N"
+      subtitle = "Red Team | Malware Dev | Pentesting"
+      typeit = true
+      social = true
+    [params.home.posts]
+      enable = true
+      paginate = 6
+
+  [params.social]
+    GitHub = "MaorSabag"
+    Twitter = ""
+
+  [params.page]
+    hiddenFromHomePage = false
+    hiddenFromSearch = false
+    twemoji = false
+    lightgallery = true       # enables image lightbox on click
+    ruby = false
+    fraction = false
+    fontawesome = true
+    linkToMarkdown = false
+    rssFullText = false
+    [params.page.toc]
+      enable = true
+      keepStatic = false
+      auto = true
+    [params.page.code]
+      copy = true             # copy button on code blocks
+      maxShownLines = 50
+    [params.page.share]
+      enable = false
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 1
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 2
+
+[markup]
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = true
+    lineNos = true
+    lineNumbersInTable = true
+    noClasses = false
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true           # allows raw HTML in markdown
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]   # JSON needed for search
