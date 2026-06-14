@@ -673,7 +673,7 @@ What started as a simple Adaptix source-code change - swapping a PEB walk for a 
 - **Implemented Ekko-style obfuscation** with a timer-queue-driven ROP chain using `NtContinue`, now extended with thread-context spoofing and a dedicated `restore_section_permissions()` step to apply correct per-section protections after each cycle.
 - **Fixed BOF crashes** by replacing the blanket `PAGE_EXECUTE_READWRITE` restore with a custom function that walks the PE section table and applies the correct protection flags per section.
 
-The beauty of this setup is that our Adaptix DLL has no idea anything changed. It calls its normal wait/IPC primitives, and behind the scenes, its entire memory image gets encrypted, the process waits, and everything comes back—with each section having exactly the right permissions—like nothing happened. Sleeping Beauty indeed.
+The beauty of this setup is that our Adaptix DLL has no idea anything changed. It calls its normal wait/IPC primitives, and behind the scenes, its entire memory image gets encrypted, the process waits, and everything comes back-with each section having exactly the right permissions-like nothing happened. Sleeping Beauty indeed.
 
 ---
 

@@ -8,17 +8,17 @@ draft: false
 
 Red Teamer and Security Researcher based in Israel. I specialize in adversary simulation, malware development, and breaking things in authorized environments so defenders can build better ones.
 
-My work spans the full offensive stack — from initial access and evasion to post-exploitation and lateral movement. I'm particularly interested in Windows internals, EDR bypass techniques, and the low-level mechanics that make offensive tooling actually work in modern environments.
+My work spans the full offensive stack - from initial access and evasion to post-exploitation and lateral movement. I'm particularly interested in Windows internals, EDR bypass techniques, and the low-level mechanics that make offensive tooling actually work in modern environments.
 
 ---
 
 ## What I Do
 
-- **Red Team Operations** — Adversary simulation, physical and logical intrusions, full-chain attack scenarios
-- **Penetration Testing** — Web, API, thick client, mobile (Android/iOS), internal network
-- **Malware Development** — Shellcode loaders, EDR evasion, process injection techniques, C2 tooling
-- **Security Research** — Windows internals, exception handling abuse, defense evasion primitives
-- **Teaching** — Cybersecurity instructor covering Kali Linux, OSINT, and social engineering
+- **Red Team Operations** - Adversary simulation, physical and logical intrusions, full-chain attack scenarios
+- **Penetration Testing** - Web, API, thick client, mobile (Android/iOS), internal network
+- **Malware Development** - Shellcode loaders, EDR evasion, process injection techniques, C2 tooling
+- **Security Research** - Windows internals, exception handling abuse, defense evasion primitives
+- **Teaching** - Cybersecurity instructor covering Kali Linux, OSINT, and social engineering
 
 ---
 
